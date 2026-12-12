@@ -1,0 +1,6 @@
+{
+  "name": "VKTECH-LessonPro– TRÌNH SOẠN GIÁO ÁN THÔNG MINH",
+  "description": "Ứng dụng soạn giáo án thông minh bằng AI dành cho giảng viên trường Cao đẳng và Trung cấp tại Việt Nam, hỗ trợ tải mẫu giáo án, phân tích chương trình môn học và xuất file Word DOCX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
